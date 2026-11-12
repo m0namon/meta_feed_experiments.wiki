@@ -1,0 +1,1 @@
+[Mona's notes](https://docs.google.com/document/d/1AzL1b3N5JyO-ArZfYAsqDZTaN8A8jeLFjAKOKkX_cI4/edit?usp=sharing)
